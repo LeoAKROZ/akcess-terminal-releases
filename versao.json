@@ -1,7 +1,7 @@
 {
-    "versao":  "1.5.9",
-    "data":  "2026-12-01",
-    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/v1.5.9/AKCESS-Terminal-Setup-1.5.9.exe",
-    "sha256":  "CB338F98F10D6B38CC803B49562817AF468A311BCCA2C5C82235CB09659A742D",
-    "notas":  "- Dicionário: busque pelo comando ou pelo que ele faz, em qualquer ordem e sem acento — \"reiniciar o modem\" acha o SVP0 2. Os mais certeiros vêm primeiro; os de outros equipamentos aparecem por último, marcados.\n- Dicionário: o SVP0 2 (reiniciar o modem) aparece em toda a linha; no VL08 e no VL12 dual SIM, também o SVP0 2 SIM0/SIM1 e o QVP0 2.\n- Dicionário: o botão de cada comando abre o AKCESS Notes na seção do equipamento conectado (a wiki antiga saiu).\n- Embarcar: a escolha de script aceita arquivos .xvm e .txt."
+    "versao":  "1.5.10",
+    "data":  "2026-12-02",
+    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/v1.5.10/AKCESS-Terminal-Setup-1.5.10.exe",
+    "sha256":  "9E2F92A41D3059BDC7DCADC971A4EC3F1B5718B78A41F7623A1A8176759D1257",
+    "notas":  "- Status: quadro Energia com a alimentação principal, a ignição, a bateria interna (diz quando está ausente, mesmo que a tensão pareça cheia), a temperatura e quando o equipamento vai dormir.\n- Status: no quadro do chip aparecem a APN configurada, o usuário e a senha (e os do SIM2 no VL08, VL12 e VL6).\n- Dicionário: novos comandos do dia a dia — SVP0 3 (reiniciar o Wi-Fi/Bluetooth), ligar e desligar Wi-Fi/Bluetooth, os resets CLN_FULL/_EVT/_SYS/_SRV, apagar buffer e LOGs, consultas de IP, DNS, APN e memória, sleep de estoque e cold start do GPS.\n- Debug do modem (SDB11): o LoRa que vem misturado fica numa aba própria — Modem, LoRa e Tudo —, na aba Debug e na janela separada; os broadcasts LoRa (FB, F9, F7, F3) e as mensagens entre equipamentos aparecem traduzidos.\n- Debug: os erros do modem (+CME/+CMS ERROR) aparecem com o código, o significado pela norma 3GPP e pelos manuais do Sierra HL78 e da Quectel (BG95 e EG915U), e quantas vezes vieram depois de qual comando — por exemplo \"CME 58 · 12× · depois de AT+CFUN=1,0;+KSRAT=3\".\n- Debug amigável: cada comando AT do modem mostra o nome que ele tem no manual (549 comandos), e a falha ao abrir socket da Quectel diz o motivo."
 }
