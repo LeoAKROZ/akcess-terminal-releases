@@ -1,7 +1,7 @@
 {
-    "versao":  "0.1.50",
-    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/mobile-v0.1.50/AKCESS-Mobile-0.1.50.apk",
-    "sha256":  "34AD9D5D2BECD34579C8E238948298CCAF1F0B360A7B3298B7A748E6C53798A0",
-    "tamanho":  59718235,
-    "notas":  "Serial pelo Cabo MAV (USB-C) com velocidade automática, aba Debug com modo amigável, TX verde e RX azul no terminal, botão para tirar o horário e atualização pelo próprio app."
+    "versao":  "0.1.53",
+    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/mobile-v0.1.53/AKCESS-Mobile-0.1.53.apk",
+    "sha256":  "0619E7A414F042B61F88741EF4C6D313E29F09215401E07C87065B94E6BC8AAC",
+    "tamanho":  59976283,
+    "notas":  "Firmware e áudio pela serial: na tela \"Firmware e áudio\", escolha \"Pela serial\" (Cabo MAV, USB-C do VIRLOC 15 ou Bluetooth do VL06) e grave a última versão publicada ou um arquivo do celular. MP3 vira áudio e a lista de áudios do equipamento (FDIR) aparece na mesma tela.\nVIRLOC 15 pela USB-C direta: aparece como \"VIRLOC 15 (USB-C)\", e a lista se atualiza sozinha quando o cabo entra ou sai.\nTerminal: o comando sai no primeiro toque e o teclado fica aberto; atalhos editáveis pelo lápis.\nDebug: o modo amigável traduz também o VIRLOC 06; botão para enviar o registro de debug.\nSensores AS: aparecem como AS100, AS200 e AS500, e conectam sozinhos com a senha padrão.\nConectar: seta de voltar no lugar do \"Trocar\"."
 }
