@@ -1,7 +1,7 @@
 {
-    "versao":  "0.1.53",
-    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/mobile-v0.1.53/AKCESS-Mobile-0.1.53.apk",
-    "sha256":  "0619E7A414F042B61F88741EF4C6D313E29F09215401E07C87065B94E6BC8AAC",
-    "tamanho":  59976283,
-    "notas":  "Firmware e áudio pela serial: na tela \"Firmware e áudio\", escolha \"Pela serial\" (Cabo MAV, USB-C do VIRLOC 15 ou Bluetooth do VL06) e grave a última versão publicada ou um arquivo do celular. MP3 vira áudio e a lista de áudios do equipamento (FDIR) aparece na mesma tela.\nVIRLOC 15 pela USB-C direta: aparece como \"VIRLOC 15 (USB-C)\", e a lista se atualiza sozinha quando o cabo entra ou sai.\nTerminal: o comando sai no primeiro toque e o teclado fica aberto; atalhos editáveis pelo lápis.\nDebug: o modo amigável traduz também o VIRLOC 06; botão para enviar o registro de debug.\nSensores AS: aparecem como AS100, AS200 e AS500, e conectam sozinhos com a senha padrão.\nConectar: seta de voltar no lugar do \"Trocar\"."
+    "versao":  "0.1.66",
+    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/mobile-v0.1.66/AKCESS-Mobile-0.1.66.apk",
+    "sha256":  "FCB1150BFA7F5994EF80F9A80959FE5B06B2EB9FEF1055A240A2423054C1AA96",
+    "tamanho":  61237851,
+    "notas":  "Gateways MOKO: nova opção \"Gateways\" na busca, para o Indoor (MKGW3, Wi-Fi) e o Outdoor (MKGW4, 4G). Mostra o status (rede, servidor MQTT, bateria, IMEI), configura APN ou Wi-Fi, o servidor MQTT da Akroz já vem preenchido, e o filtro Sensores Akroz (todos os AS ou AS100/AS200/AS500). Grava só o que mudou e reinicia, sempre com confirmação. Conecta sozinho com as senhas padrão e só pergunta a senha se nenhuma servir.\nSensores AS: ajustes do aparelho, teste do botão, conteúdo e gatilho dos slots, cor da temperatura, e a AS500 sem nome agora aparece na busca.\nÁudio: o nome do áudio pode ser editado, e o MP3 pode ser recebido por \"Compartilhar\" de outro app.\nCorreção: as abas (Conectar, Status, Firmware) sumiam ao sair do app com o teclado aberto e voltar."
 }
