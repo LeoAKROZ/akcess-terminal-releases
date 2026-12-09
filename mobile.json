@@ -1,7 +1,7 @@
 {
-    "versao":  "0.1.66",
-    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/mobile-v0.1.66/AKCESS-Mobile-0.1.66.apk",
-    "sha256":  "FCB1150BFA7F5994EF80F9A80959FE5B06B2EB9FEF1055A240A2423054C1AA96",
-    "tamanho":  61237851,
-    "notas":  "Gateways MOKO: nova opção \"Gateways\" na busca, para o Indoor (MKGW3, Wi-Fi) e o Outdoor (MKGW4, 4G). Mostra o status (rede, servidor MQTT, bateria, IMEI), configura APN ou Wi-Fi, o servidor MQTT da Akroz já vem preenchido, e o filtro Sensores Akroz (todos os AS ou AS100/AS200/AS500). Grava só o que mudou e reinicia, sempre com confirmação. Conecta sozinho com as senhas padrão e só pergunta a senha se nenhuma servir.\nSensores AS: ajustes do aparelho, teste do botão, conteúdo e gatilho dos slots, cor da temperatura, e a AS500 sem nome agora aparece na busca.\nÁudio: o nome do áudio pode ser editado, e o MP3 pode ser recebido por \"Compartilhar\" de outro app.\nCorreção: as abas (Conectar, Status, Firmware) sumiam ao sair do app com o teclado aberto e voltar."
+    "versao":  "0.1.67",
+    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/mobile-v0.1.67/AKCESS-Mobile-0.1.67.apk",
+    "sha256":  "C019E90AF2A586CD7A5775B6C40CDB8C57A264D6B293CFBAB2AE2DE765212338",
+    "tamanho":  63737492,
+    "notas":  "Nome novo (Akcess BLE) e ícone. Sensores AS: temperatura, umidade, bateria e botão na busca, e Acompanhar ao vivo. Ler a etiqueta pelo QR code (sensores e gateways MOKO). Gateways: confere o que foi gravado, operadora com APN pronta (Allcom, Vivo, Claro, TIM, Emnify ou Outros), aviso de sem chip e firmware do MKGW4 pelo Bluetooth. Rolagem mais fluida: arrastar sobre um campo não abre mais o teclado."
 }
