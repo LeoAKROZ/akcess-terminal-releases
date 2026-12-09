@@ -1,7 +1,7 @@
 {
-    "versao":  "1.5.10",
-    "data":  "2026-12-02",
-    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/v1.5.10/AKCESS-Terminal-Setup-1.5.10.exe",
-    "sha256":  "9E2F92A41D3059BDC7DCADC971A4EC3F1B5718B78A41F7623A1A8176759D1257",
-    "notas":  "- Status: quadro Energia com a alimentação principal, a ignição, a bateria interna (diz quando está ausente, mesmo que a tensão pareça cheia), a temperatura e quando o equipamento vai dormir.\n- Status: no quadro do chip aparecem a APN configurada, o usuário e a senha (e os do SIM2 no VL08, VL12 e VL6).\n- Dicionário: novos comandos do dia a dia — SVP0 3 (reiniciar o Wi-Fi/Bluetooth), ligar e desligar Wi-Fi/Bluetooth, os resets CLN_FULL/_EVT/_SYS/_SRV, apagar buffer e LOGs, consultas de IP, DNS, APN e memória, sleep de estoque e cold start do GPS.\n- Debug do modem (SDB11): o LoRa que vem misturado fica numa aba própria — Modem, LoRa e Tudo —, na aba Debug e na janela separada; os broadcasts LoRa (FB, F9, F7, F3) e as mensagens entre equipamentos aparecem traduzidos.\n- Debug: os erros do modem (+CME/+CMS ERROR) aparecem com o código, o significado pela norma 3GPP e pelos manuais do Sierra HL78 e da Quectel (BG95 e EG915U), e quantas vezes vieram depois de qual comando — por exemplo \"CME 58 · 12× · depois de AT+CFUN=1,0;+KSRAT=3\".\n- Debug amigável: cada comando AT do modem mostra o nome que ele tem no manual (549 comandos), e a falha ao abrir socket da Quectel diz o motivo."
+    "versao":  "1.5.11",
+    "data":  "2026-12-09",
+    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/v1.5.11/AKCESS-Terminal-Setup-1.5.11.exe",
+    "sha256":  "94837455B63850851793958C85067FB1917943ABFD2F66E32A7EEBE1D0E51285",
+    "notas":  "- Status: Motorista, Rede CAN e Energia viraram quadros opcionais. O botão \"Adicionar quadro\" mostra e esconde cada um, e ao adicionar abre o \"Organizar quadros\" para escolher a posição. Quadro fora do Status não é consultado no equipamento.\n- Debug: sem nenhum modo de debug ligado, as respostas das consultas do Status, do terminal e do script não aparecem mais na saída de debug.\n- Simulador de veículo: só inicia com o CANversor conectado e identificado, e com \"enviar quadros simulados\" marcado — sem ele os quadros não chegam ao equipamento. Se o CANversor cair, a simulação para e avisa.\n- Ajustes, Aparência: a cor de destaque e o tamanho da interface saíram; fica só o tema."
 }
