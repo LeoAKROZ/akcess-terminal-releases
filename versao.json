@@ -1,7 +1,7 @@
 {
-    "versao":  "1.5.11",
+    "versao":  "1.5.12",
     "data":  "2026-12-09",
-    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/v1.5.11/AKCESS-Terminal-Setup-1.5.11.exe",
-    "sha256":  "94837455B63850851793958C85067FB1917943ABFD2F66E32A7EEBE1D0E51285",
-    "notas":  "- Status: Motorista, Rede CAN e Energia viraram quadros opcionais. O botão \"Adicionar quadro\" mostra e esconde cada um, e ao adicionar abre o \"Organizar quadros\" para escolher a posição. Quadro fora do Status não é consultado no equipamento.\n- Debug: sem nenhum modo de debug ligado, as respostas das consultas do Status, do terminal e do script não aparecem mais na saída de debug.\n- Simulador de veículo: só inicia com o CANversor conectado e identificado, e com \"enviar quadros simulados\" marcado — sem ele os quadros não chegam ao equipamento. Se o CANversor cair, a simulação para e avisa.\n- Ajustes, Aparência: a cor de destaque e o tamanho da interface saíram; fica só o tema."
+    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/v1.5.12/AKCESS-Terminal-Setup-1.5.12.exe",
+    "sha256":  "A888CFE11F7B7FE22EC6D24E2C899DC60DEDD7B0F872651B307CBA17C1C2BFA7",
+    "notas":  "- Visual novo, o mesmo do AKCESS Mobile: preto e branco, telas em pílulas no alto, a faixa do equipamento num cartão e os quadros arredondados sobre fundo pontilhado. Os comandos, as respostas e os valores do protocolo ficam numa fonte própria, mais fácil de ler. Tema claro e escuro continuam em Ajustes › Aparência.\n- Status: o quadro Posicionamento ganhou um mapa da posição no espaço que ficava vazio — marcador verde para a posição atual e âmbar para a última válida, com botões de aproximar e afastar. Sem internet, aparece só o aviso; a leitura do equipamento não depende do mapa.\n- Status: com um VL6 conectado, o bloco \"Memória de região\" não aparece mais — o VL6 não divide a memória por região.\n- Terminal e Debug: ao rolar o log para cima, aparece uma seta para voltar à linha mais nova, com quantas linhas chegaram enquanto você lia. A tecla End faz o mesmo.\n- Debug: cada aviso de erro do modem (+CME/+CMS ERROR) tem um X para fechar, e há um botão para fechar todos. O aviso fechado só volta depois de limpar a saída.\n- Debug amigável da CAN2: os quadros J1939 da CAN2 aparecem traduzidos, como os da CAN1."
 }
