@@ -1,7 +1,7 @@
 {
-    "versao":  "0.1.68",
-    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/mobile-v0.1.68/AKCESS-Mobile-0.1.68.apk",
-    "sha256":  "1ECD22BB2685857C76DF999150F00EB907790A476CF98F9979CEC84AC5E11E4D",
+    "versao":  "0.1.69",
+    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/mobile-v0.1.69/AKCESS-Mobile-0.1.69.apk",
+    "sha256":  "D93AEF23E57EDF83F577576012A04321524A7650F16391CB4D1AA55C6C0F1CC3",
     "tamanho":  63774356,
-    "notas":  "- Atualizar firmware usa sempre o socket 0, o reporte 10 e o evento 199 com os comandos padrão (F4: VSIP0; VL6: SIP0 e ZG0), e no fim os três voltam ao que estavam antes.\n- VL06 agora pode ser preparado para atualização remota pela tela de Firmware.\n- Consultas: textos em português mais natural (\"dados brutos\", \"Resposta bruta\", \"Rumo do GPS\", \"Conexão de dados\")."
+    "notas":  "- Sensor AS200: os ícones de temperatura e umidade ficam centralizados, na página do sensor e nas etiquetas da busca. O termômetro foi redesenhado e ficou mais nítido.\n- Consultas: a resposta do QUT não repete mais o aviso de dados brutos."
 }
