@@ -1,7 +1,7 @@
 {
-    "versao":  "1.5.13",
-    "data":  "2026-12-09",
-    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/v1.5.13/AKCESS-Terminal-Setup-1.5.13.exe",
-    "sha256":  "643E8CE2C549BD3B8C76E84A787C927AB1C77AD522B8BD21605D5DEF0710CA76",
-    "notas":  "- Status: o VL15 mostra as saídas OUT0 a OUT3, e a OUT3 liga e desliga com um clique, como as outras. No VL15 padrão (sem FULL), OUT2 e OUT3 não fazem nada.\n- Status: o VOT (tensão Virnet) liga e desliga pela tela. No VL6 e no VL8 ele é a OUT2, agora chamada \"OUT2 VOT\"; nos demais aparece um quadrado VOT depois das saídas.\n- Conectar: a barra de conexão ficou mais baixa, sem os rótulos Porta e Velocidade. O nome aparece ao passar o mouse na caixa.\n- Status: sem internet, o mapa continua mostrando os lugares que já tinham sido vistos, mesmo depois de uma semana.\n- Consultas: \"campos crus\" virou \"dados brutos\", e nomes de campo que vinham do inglês passaram para o português (Código, Rumo). Nas outras telas, \"cru\" também saiu: bytes brutos, valor bruto, \"como chegou\"."
+    "versao":  "1.5.14",
+    "data":  "2026-12-22",
+    "url":  "https://github.com/LeoAKROZ/akcess-terminal-releases/releases/download/v1.5.14/AKCESS-Terminal-Setup-1.5.14.exe",
+    "sha256":  "8349642D48FD5E74BF32713A6C9C892D383390A16FA20FDC6B2F6F25632016C8",
+    "notas":  "- Conectar: quando a conexão cai e um comando não sai, a tela diz qual comando foi e em qual porta, com um botão Reconectar. Antes aparecia só \"Erro interno contornado\". O comando não é repetido sozinho.\n- Conectar: com a velocidade em Automático, a tela podia continuar como \"conectado\" depois de a porta cair, e não mostrava o aviso de limpeza (CLN) em andamento. Corrigido.\n- Terminal: comando digitado em minúsculas, que o equipamento recusa, mostra dentro da caixa a opção de passar para maiúsculas. Nada é convertido sozinho, por causa de APN e senha.\n- Terminal: quando o equipamento recusa um comando com MESSAGE_ERROR, uma linha diz qual foi. O MESSAGE_ERROR que só acompanha uma resposta boa, comum pelo Bluetooth, não gera aviso.\n- Debug amigável do modem: pacote TCP sem dados aparece como \"pacote sem dados\", com o servidor e a porta.\n- Registro: equipamento com registro grande (vários MB) abria travando o AKCESS em \"Não está respondendo\". Agora abre na hora, já no fim do registro.\n- Atualização: quem instalou \"apenas para mim\" atualiza a própria cópia, sem pedir administrador. Antes, se a máquina também tinha uma instalação \"para todos os usuários\", a atualização ia para ela."
 }
